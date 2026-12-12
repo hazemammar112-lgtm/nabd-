@@ -4,7 +4,7 @@ import 'screens/nabd_app_screen.dart';
 
 
 void main() {
-  runApp(NabdAppScreen());
+  runApp(MyApp());
 }
 
 
