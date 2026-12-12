@@ -1,8 +1,13 @@
 import 'package:flutter/material.dart';
+import 'screens/nabd_app_screen.dart';
+
+
 
 void main() {
-  runApp(const MyApp());
+  runApp(NabdAppScreen());
 }
+
+
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
