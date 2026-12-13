@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
 
 class NabdLogo extends StatelessWidget {
-  const NabdLogo({
-    super.key,
-  });
+  const NabdLogo({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -42,11 +40,7 @@ class NabdLogo extends StatelessWidget {
             fontWeight: FontWeight.w900,
           ),
         ),
-        const Icon(
-          Icons.add,
-          color: Color(0xffFF5C73),
-          size: 60,
-        ),
+        const Icon(Icons.add, color: Color(0xffFF5C73), size: 60),
       ],
     );
   }

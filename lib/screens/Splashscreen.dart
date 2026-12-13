@@ -1,8 +1,24 @@
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/Category/NabdLogo.dart';
+import 'package:nabd_plus/screens/welcomeRole.dart';
 
-class Splashscreen extends StatelessWidget {
+class Splashscreen extends StatefulWidget {
   const Splashscreen({super.key});
+
+  @override
+  State<Splashscreen> createState() => _SplashscreenState();
+}
+
+class _SplashscreenState extends State<Splashscreen> {
+  void initState() {
+    super.initState();
+    Future.delayed(const Duration(seconds: 3), () {
+      if (!mounted) return;
+      Navigator.of(context).pushReplacement(
+        MaterialPageRoute(builder: (context) => const Welcomerole()),
+      );
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -53,4 +69,3 @@ class Splashscreen extends StatelessWidget {
     );
   }
 }
-
