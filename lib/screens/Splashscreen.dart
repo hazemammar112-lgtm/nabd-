@@ -10,7 +10,7 @@ class Splashscreen extends StatefulWidget {
 }
 
 class _SplashscreenState extends State<Splashscreen> {
-  void initState() {
+  void initState(){
     super.initState();
     Future.delayed(const Duration(seconds: 3), () {
       if (!mounted) return;
@@ -34,7 +34,9 @@ class _SplashscreenState extends State<Splashscreen> {
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    NabdLogo(),
+                    NabdLogo(
+                      textColor: Colors.white,
+                    ),
                     const SizedBox(height: 16),
                     const Text(
                       'Every second counts.',
@@ -69,3 +71,5 @@ class _SplashscreenState extends State<Splashscreen> {
     );
   }
 }
+
+

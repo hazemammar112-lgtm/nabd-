@@ -8,7 +8,11 @@ class Welcomerole extends StatelessWidget    {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar:AppBar(
-        title:NabdLogo(),
+        title:NabdLogo(
+  height: 40,
+  textColor: Color(0xff12233F),
+  plusColor: Color(0xffC8102E),
+),
         centerTitle: true,
       )
     );
