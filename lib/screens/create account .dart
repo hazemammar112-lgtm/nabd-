@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/Category/AccountLinkText.dart';
+import 'package:nabd_plus/Category/AppTextfield.dart';
 import 'package:nabd_plus/Category/PrimaryButton.dart';
 
 class CreateAccountScreen extends StatelessWidget {
@@ -51,30 +52,51 @@ class CreateAccountScreen extends StatelessWidget {
               ),
               Text(
                 'Step 1 · Your details',
-                style: TextStyle(
-                  color: Color(0xff5B6778),
-                  fontSize: 11,
-                ),
+                style: TextStyle(color: Color(0xff5B6778), fontSize: 11),
               ),
             ],
           ),
         ),
       ),
-      body:SafeArea(
+      body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 20),
           child: Column(
             children: [
-              // الجزء القابل للسكرول (الكارت + الحقول)
               Expanded(
                 child: SingleChildScrollView(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       const SizedBox(height: 8),
-
-                      // الكارت: Creating account as ... Change
-                    
+                      RoleInfoCard(
+                        label: 'Creating account as',
+                        role: 'General user',
+                        onChange: () => Navigator.of(context).pop(),
+                      ),
+                      const SizedBox(height: 18),
+                      const AppTextField(
+                        label: 'Full name',
+                        hint: 'Sara Hassan',
+                      ),
+                      const SizedBox(height: 14),
+                      const AppTextField(
+                        label: 'Email',
+                        hint: 'sara.hassan@example.com',
+                        keyboardType: TextInputType.emailAddress,
+                      ),
+                      const SizedBox(height: 14),
+                      const AppTextField(
+                        label: 'Mobile number',
+                        hint: '+20 10 0000 0000',
+                        keyboardType: TextInputType.phone,
+                      ),
+                      const SizedBox(height: 14),
+                      const AppTextField(
+                        label: 'Password',
+                        hint: '••••••••••',
+                        obscureText: true,
+                      ),
                       const SizedBox(height: 6),
                       const Text(
                         'At least 8 characters, with a number.',
@@ -83,32 +105,11 @@ class CreateAccountScreen extends StatelessWidget {
                           fontSize: 11,
                         ),
                       ),
-
-                      // مكان الـ Checkbox (لسه ما عملناه)
                       const SizedBox(height: 16),
                     ],
                   ),
                 ),
               ),
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-              
-
-              // 3) الزرار والسطر اللي تحته (ثابتين في آخر الصفحة)
               PrimaryButton(text: 'Create account', onPressed: () {}),
               const SizedBox(height: 12),
               AccountLinkText(
@@ -124,4 +125,3 @@ class CreateAccountScreen extends StatelessWidget {
     );
   }
 }
-   
