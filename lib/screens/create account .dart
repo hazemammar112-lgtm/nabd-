@@ -2,10 +2,17 @@ import 'package:flutter/material.dart';
 import 'package:nabd_plus/Category/AccountLinkText.dart';
 import 'package:nabd_plus/Category/AppTextfield.dart';
 import 'package:nabd_plus/Category/PrimaryButton.dart';
+import 'package:nabd_plus/Category/RoleInfoCard.dart';
 
-class CreateAccountScreen extends StatelessWidget {
+class CreateAccountScreen extends StatefulWidget {
   const CreateAccountScreen({super.key});
 
+  @override
+  State<CreateAccountScreen> createState() => _CreateAccountScreenState();
+}
+bool agreed = true;
+
+class _CreateAccountScreenState extends State<CreateAccountScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -105,6 +112,36 @@ class CreateAccountScreen extends StatelessWidget {
                           fontSize: 11,
                         ),
                       ),
+                       Row(
+  crossAxisAlignment: CrossAxisAlignment.start,
+  children: [
+    SizedBox(
+      height: 20,
+      width: 20,
+      child: Checkbox(
+        value: agreed,
+        onChanged: (v) => setState(() => agreed = v ?? false),
+        activeColor: const Color(0xffC8102E),
+        materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(4),
+        ),
+        side: const BorderSide(color: Color(0xffC5D0E0), width: 1.5),
+      ),
+    ),
+    const SizedBox(width: 10),
+    const Expanded(
+      child: Text(
+        'I agree to the terms and understand how my health data is shared, by role and only for a short time.',
+        style: TextStyle(
+          color: Color(0xff344256),
+          fontSize: 12,
+          height: 1.4,
+        ),
+      ),
+    ),
+  ],
+),
                       const SizedBox(height: 16),
                     ],
                   ),
