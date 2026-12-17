@@ -3,7 +3,6 @@ import 'package:nabd_plus/Category/AccountLinkText.dart';
 import 'package:nabd_plus/Category/AppTextfield.dart';
 import 'package:nabd_plus/Category/PrimaryButton.dart';
 import 'package:nabd_plus/Category/RoleInfoCard.dart';
-import 'package:nabd_plus/Category/StepProgressBar.dart';
 import 'package:nabd_plus/screens/SignInScreen.dart';
 import 'package:nabd_plus/screens/create_passport.dart';
 

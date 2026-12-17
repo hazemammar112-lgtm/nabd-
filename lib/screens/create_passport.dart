@@ -4,6 +4,7 @@ import 'package:nabd_plus/Category/BloodTypeChip.dart';
 import 'package:nabd_plus/Category/PrimaryButton.dart';
 import 'package:nabd_plus/Category/StepProgressBar.dart';
 import 'package:nabd_plus/Category/TagChip.dart';
+import 'package:nabd_plus/screens/EmergencyContacts.dart';
 
 class CreatePassport extends StatefulWidget {
   const CreatePassport({super.key});
@@ -14,8 +15,14 @@ class CreatePassport extends StatefulWidget {
 
 class _CreatePassportState extends State<CreatePassport> {
   final List<String> bloodTypes = [
-    'A+', 'A-', 'B+', 'B-',
-    'AB+', 'AB-', 'O+', 'O-',
+    'A+',
+    'A-',
+    'B+',
+    'B-',
+    'AB+',
+    'AB-',
+    'O+',
+    'O-',
   ];
   int selectedBlood = 0;
 
@@ -31,10 +38,7 @@ class _CreatePassportState extends State<CreatePassport> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const StepProgressBar(
-              currentStep: 1,
-              title: 'Medical basics',
-            ),
+            const StepProgressBar(currentStep: 1, title: 'Medical basics'),
             Expanded(
               child: SingleChildScrollView(
                 padding: const EdgeInsets.symmetric(horizontal: 20),
@@ -187,7 +191,14 @@ class _CreatePassportState extends State<CreatePassport> {
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
               child: PrimaryButton(
                 text: 'Continue',
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.pushReplacement(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const EmergencyContacts(),
+                    ),
+                  );
+                },
               ),
             ),
           ],

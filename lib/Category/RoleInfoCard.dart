@@ -8,8 +8,8 @@ class RoleInfoCard extends StatelessWidget {
     required this.onChange,
   });
 
-  final String label; // "Creating account as" / "Signing in as"
-  final String role; // "General user"
+  final String label; 
+  final String role; 
   final VoidCallback onChange;
 
   @override
