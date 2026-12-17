@@ -3,11 +3,13 @@ import 'package:flutter/material.dart';
 class StepProgressBar extends StatelessWidget {
   final int currentStep;
   final int totalSteps;
+  final String title;
 
   const StepProgressBar({
     super.key,
     required this.currentStep,
     this.totalSteps = 3,
+     required this.title,
   });
 
   @override
@@ -42,8 +44,8 @@ class StepProgressBar extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                   Text(
-                   'Step $currentStep of $totalSteps · Medical basics',
+                  Text(
+                    'Step $currentStep of $totalSteps · Medical basics',
                     style: TextStyle(fontSize: 13, color: Color(0xff64748B)),
                   ),
                   const SizedBox(height: 8),
