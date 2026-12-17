@@ -3,6 +3,7 @@ import 'package:nabd_plus/Category/AccountLinkText.dart';
 import 'package:nabd_plus/Category/NabdLogo.dart';
 import 'package:nabd_plus/Category/PrimaryButton.dart';
 import 'package:nabd_plus/Category/RoleCard.dart';
+import 'package:nabd_plus/screens/SignInScreen.dart';
 import 'package:nabd_plus/screens/create%20account%20.dart';
 
 class Welcomerole extends StatefulWidget {
@@ -99,7 +100,14 @@ class _WelcomeroleState extends State<Welcomerole> {
               child: AccountLinkText(
                 questionText: 'Already have an account?',
                 linkText: 'Sign in',
-                onLinkTap: () {},
+                onLinkTap: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const SignInScreen(),
+                    ),
+                  );
+                },
                 noteText:
                     'Hospital staff, trainers and operators sign in on the web portal.',
               ),
