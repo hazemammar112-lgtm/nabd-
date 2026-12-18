@@ -7,6 +7,7 @@ class CheckItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
+        
         Icon(
           Icons.check,
           color: Color(0xff0B7A6B),

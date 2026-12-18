@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/screen/donorProfile.dart';
 import 'package:nabd_plus/screens/All_screen_path.dart';
 
 class BottomNavBar extends StatefulWidget {
@@ -18,6 +19,7 @@ class _BottomNavBarState extends State<BottomNavBar> {
     MedicalInfoScreen(),
     EmergencyQrScreen(),
     EmergencySosScreen(),
+    DonorProfile(),
   ];
 
   @override
@@ -28,7 +30,7 @@ class _BottomNavBarState extends State<BottomNavBar> {
       bottomNavigationBar: showBottomNav
           ? BottomNavigationBar(
              onTap: (index) {
-  if (index == 3) return;
+  
 
   setState(() {
     currentScreen = index;

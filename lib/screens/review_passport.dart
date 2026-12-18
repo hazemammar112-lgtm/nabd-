@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/Category/StepProgressBar.dart';
+import 'package:nabd_plus/screens/bottom_nav_bar_screen.dart';
 import '../Category/PrimaryButton.dart';
 
 class ReviewPassport extends StatelessWidget {
@@ -76,7 +77,12 @@ class ReviewPassport extends StatelessWidget {
               PrimaryButton(
                 text: 'Finish and get my QR',
                 onPressed: () {
-                
+                 
+                 Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const BottomNavBar(),
+                    ));
                 },
               ),
               TextButton(
