@@ -3,6 +3,7 @@ import 'package:nabd_plus/Category/ContactCard.dart';
 import 'package:nabd_plus/Category/OutlineAddButton.dart';
 import 'package:nabd_plus/Category/PrimaryButton.dart';
 import 'package:nabd_plus/Category/StepProgressBar.dart';
+import 'package:nabd_plus/screens/review_passport.dart';
 
 class EmergencyContacts extends StatelessWidget {
   const EmergencyContacts({super.key});
@@ -58,12 +59,21 @@ class EmergencyContacts extends StatelessWidget {
                       text: '+ Add another contact',
                       onPressed: () {},
                     ),
-                    SizedBox(height: 270,),
-                   
-                   PrimaryButton(text:"Continue" , onPressed: (){}),
-                   SizedBox(height: 10,),
-                   Center(child: Text("Back to medical basics"))
-                   
+                    SizedBox(height: 270),
+
+                    PrimaryButton(
+                      text: "Continue",
+                      onPressed: () {
+                        Navigator.pushReplacement(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const ReviewPassport(),
+                          ),
+                        ); 
+                      },
+                    ),
+                    SizedBox(height: 10),
+                    Center(child: Text("Back to medical basics")),
                   ],
                 ),
               ),

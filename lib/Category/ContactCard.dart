@@ -9,7 +9,7 @@ class ContactCard extends StatelessWidget {
   });
 
   final String name;
-  final String details; // "Brother · 010 0000 0001"
+  final String details;
   final VoidCallback onEdit;
 
   @override
