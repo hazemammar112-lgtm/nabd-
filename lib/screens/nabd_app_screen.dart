@@ -11,3 +11,4 @@ class NabdAppScreen extends StatelessWidget {
     );
   }
 }
+
