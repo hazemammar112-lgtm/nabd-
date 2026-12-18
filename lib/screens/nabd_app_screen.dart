@@ -7,7 +7,8 @@ class NabdAppScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: MedicalInfoScreen(),
+      debugShowCheckedModeBanner: false,
+      home: BottomNavBar(),
     );
   }
 }
