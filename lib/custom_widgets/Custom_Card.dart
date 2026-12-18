@@ -31,7 +31,7 @@ class cardInfo extends StatelessWidget {
               borderRadius: BorderRadius.circular(17),
             ),
             child: cardName == "NFC"
-                ? Image.asset("images/nfc.png")
+                ? Image.asset("assets/nfc.png")
                 : Icon(
                     Icons.location_on_outlined,
                     size: 23,

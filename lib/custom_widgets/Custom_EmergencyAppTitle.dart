@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 
+
+import 'package:nabd_plus/screens/All_screen_path.dart';
+
 class EmergencyAppTitle extends StatelessWidget {
   final String data;
     final  Color  dataColor;
@@ -15,15 +18,27 @@ class EmergencyAppTitle extends StatelessWidget {
       child: Row(
         children: [
           const SizedBox(width: 9),
-           CircleAvatar(
-            radius: 22,
-            backgroundColor: circleColor ,//Color(0xff34445F),
-            child: Icon(
-              Icons.arrow_back_ios_new,
-              size: 22,
-              color: iconColor ,//Colors.white,
-            ),
-          ),
+    
+  InkWell(
+  onTap: () {
+    Navigator.pushAndRemoveUntil(
+      context,
+      MaterialPageRoute(
+        builder: (context) => BottomNavBar(),
+      ),
+      (route) => false,
+    );
+  },
+  child: CircleAvatar(
+    radius: 22,
+    backgroundColor: circleColor,
+    child: Icon(
+      Icons.arrow_back_ios_new,
+      size: 22,
+      color: iconColor,
+    ),
+  ),
+),
           const SizedBox(width: 12),
            Text(
             "Emergency $data",

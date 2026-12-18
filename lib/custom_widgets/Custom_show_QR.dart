@@ -22,7 +22,7 @@ child: Padding(
     decoration: BoxDecoration(
    borderRadius: BorderRadius.circular(17),
   color: Color(0xffFFFFFF),
-  image: DecorationImage(image:AssetImage("images/Icon.png")) , 
+  image: DecorationImage(image:AssetImage("assets/Icon.png")) , 
                    ),
    height: 56,width: 56,
   

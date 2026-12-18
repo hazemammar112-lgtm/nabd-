@@ -8,10 +8,7 @@ class NabdAppScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-     // home: MedicalInfoScreen(),
-     home:EmergencyQrScreen(),
-     // home :NewEmergencyQrScreen() ,
-     //home: EmergencySosScreen(),
+      home: BottomNavBar(),
     );
   }
 }
