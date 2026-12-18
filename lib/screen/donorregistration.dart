@@ -1,9 +1,9 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/custom_widget/AppButtom.dart';
 import 'package:nabd_plus/custom_widget/Validator.dart';
 import 'package:nabd_plus/custom_widget/customTextFrom.dart';
 import 'package:nabd_plus/custom_widget/itemSwicth.dart';
+import 'package:nabd_plus/custom_widget/topscreen.dart';
 
 class DonorScreen extends StatefulWidget {
   const DonorScreen({super.key});
@@ -28,54 +28,9 @@ class _DonorScreenState extends State<DonorScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Row(
-                    children: [
-                      Container(
-                        padding: EdgeInsets.only(
-                          left: 18,
-                          top: 12,
-                          bottom: 12,
-                          right: 9,
-                        ),
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(25),
-                          border: Border.all(color: Color(0xffE3E8EE)),
-                          color: Colors.white,
-                        ),
-                        child: Column(
-                          children: [
-                            Center(
-                              child: InkWell(
-                                onTap: () {},
-                                child: Icon(Icons.arrow_back_ios),
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                      SizedBox(width: 15),
-                      Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            "Become a donor",
-                            style: TextStyle(
-                              fontSize: 22,
-                              fontWeight: .w700,
-                              color: Color(0xff0E1A2B),
-                            ),
-                          ),
-                          Text(
-                            "Volunteer donor · Step 1 of 1",
-                            style: TextStyle(
-                              fontSize: 12,
-                              fontWeight: .w700,
-                              color: Color(0xff5B6778),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ],
+                  TopScreen(
+                    text1: "Become a donor",
+                    text2: "Volunteer donor · Step 1 of 1",
                   ),
                   SizedBox(height: 25),
                   Text(
@@ -166,14 +121,24 @@ class _DonorScreenState extends State<DonorScreen> {
                     ),
                   ),
                   SizedBox(height: 13),
-                  ItemSwicth(
-                    value: count,
-                    onChanged: (value) {
-                      setState(() {
-                        count = value;
-                      });
-                    },
-                    text: "Alerts within 10 km, matched to your\nblood group.",
+                  Container(
+                    padding: EdgeInsets.all(15),
+                    width: double.infinity,
+                    decoration: BoxDecoration(
+                      color: Colors.white,
+                      borderRadius: BorderRadius.circular(18),
+                    ),
+                    child: ItemSwicth(
+                      value: count,
+                      onChanged: (value) {
+                        setState(() {
+                          count = value;
+                        });
+                      },
+                      text1: "Available for alerts",
+                      text2:
+                          "Alerts within 10 km, matched to your\nblood group.",
+                    ),
                   ),
                   SizedBox(height: 70),
                   InkWell(

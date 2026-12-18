@@ -64,14 +64,24 @@ class _DonorProfileState extends State<DonorProfile> {
                 ],
               ),
               SizedBox(height: 18),
-              ItemSwicth(
-                value: item,
-                onChanged: (value) {
-                  setState(() {
-                    item = value;
-                  });
-                },
-                text: "Turn off when you can't donate. You\nwon't be notified.",
+              Container(
+                padding: EdgeInsets.all(15),
+                width: double.infinity,
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(18),
+                ),
+                child: ItemSwicth(
+                  value: item,
+                  onChanged: (value) {
+                    setState(() {
+                      item = value;
+                    });
+                  },
+                  text1: "Available for alerts",
+                  text2:
+                      "Turn off when you can't donate. You\nwon't be notified.",
+                ),
               ),
               SizedBox(height: 13),
               Container(
