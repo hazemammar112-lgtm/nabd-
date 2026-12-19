@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/screens/All_screen_path.dart';
 
 class CustomButton extends StatelessWidget {
   final String buttonName;
