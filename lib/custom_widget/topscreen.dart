@@ -1,7 +1,3 @@
-
-
-
-
 import 'package:flutter/material.dart';
 
 class TopScreen extends StatelessWidget {
@@ -22,7 +18,12 @@ class TopScreen extends StatelessWidget {
           child: Column(
             children: [
               Center(
-                child: InkWell(onTap: () {}, child: Icon(Icons.arrow_back_ios)),
+                child: InkWell(
+                  onTap: () {
+                    Navigator.pop(context);
+                  },
+                  child: Icon(Icons.arrow_back_ios),
+                ),
               ),
             ],
           ),
