@@ -3,6 +3,7 @@ import 'package:nabd_plus/custom_widget/AppButtom.dart';
 import 'package:nabd_plus/custom_widget/Edit_healthy.dart';
 import 'package:nabd_plus/custom_widget/itemSwicth.dart';
 import 'package:nabd_plus/custom_widget/bottom.dart';
+import 'package:nabd_plus/screens/SignInScreen.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -150,7 +151,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
               ),
               SizedBox(height: 14),
               InkWell(
-                onTap: () {},
+                onTap: () {
+                  Navigator.pushAndRemoveUntil(
+                    context,
+                    MaterialPageRoute(builder: (context) => SignInScreen()),
+                    (e) => false,
+                  );
+                },
                 child: AppButtom(
                   colorBorder: Colors.white,
                   color: Colors.black,

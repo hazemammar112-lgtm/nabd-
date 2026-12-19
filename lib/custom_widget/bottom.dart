@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/screen/Bottomnavbar.dart';
+import 'package:nabd_plus/screens/bottom_nav_bar_screen.dart';
 
 class AppNavBar extends StatelessWidget {
   AppNavBar({super.key});
@@ -12,7 +12,9 @@ class AppNavBar extends StatelessWidget {
       onTap: (value) {
         Navigator.pushReplacement(
           context,
-          MaterialPageRoute(builder: (context) => Bottomnavbar()),
+          MaterialPageRoute(
+            builder: (context) => BottomNavBar(startIndex: value),
+          ),
         );
       },
       type: BottomNavigationBarType.fixed,

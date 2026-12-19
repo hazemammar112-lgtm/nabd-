@@ -1,16 +1,16 @@
 
 import 'package:flutter/material.dart';
 
-class cardInfo extends StatelessWidget {
+class CardInfo extends StatelessWidget {
   final String cardName;
 
-  const cardInfo({super.key, required this.cardName});
+  const CardInfo({super.key, required this.cardName});
 
   @override
   Widget build(BuildContext context) {
     return Container(
       height: 83,
-      width: 342,
+      width: double.infinity,
       decoration: BoxDecoration(
         color: cardName == "NFC"
             ? Color(0xff34445F)

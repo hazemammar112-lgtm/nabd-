@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/screen/Bottomnavbar.dart';
+import 'package:nabd_plus/screen/notifications.dart';
 
 class Screen extends StatelessWidget {
   const Screen({super.key});
@@ -8,8 +8,8 @@ class Screen extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home:
-          Bottomnavbar(),
+      home: Notifications(),
+      // Bottomnavbar(),
     );
   }
 }

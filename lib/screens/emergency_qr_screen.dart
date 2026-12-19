@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/custom_widgets/All_widgets_path.dart';
 import 'package:nabd_plus/screens/All_screen_path.dart';
@@ -40,7 +39,7 @@ class EmergencyQrScreen extends StatelessWidget {
               const SizedBox(height: 22),
               QRCode(),
               const SizedBox(height: 22),
-              cardInfo(cardName: "NFC"),
+              CardInfo(cardName: "NFC"),
               const SizedBox(height: 33),
               Scan(),
             ],
