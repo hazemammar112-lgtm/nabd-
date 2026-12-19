@@ -33,7 +33,9 @@ class OflineScreen extends StatelessWidget {
               ),
               SizedBox(height: 230),
               InkWell(
-                onTap: () {},
+                onTap: () {
+                  Navigator.pop(context);
+                },
                 child: AppButtom(
                   colorBorder: Color(0xffC8102E),
                   text: "Try again",

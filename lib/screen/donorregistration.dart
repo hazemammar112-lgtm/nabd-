@@ -4,6 +4,7 @@ import 'package:nabd_plus/custom_widget/Validator.dart';
 import 'package:nabd_plus/custom_widget/customTextFrom.dart';
 import 'package:nabd_plus/custom_widget/itemSwicth.dart';
 import 'package:nabd_plus/custom_widget/topscreen.dart';
+import 'package:nabd_plus/screen/bloodRequest.dart';
 
 class DonorScreen extends StatefulWidget {
   const DonorScreen({super.key});
@@ -143,7 +144,14 @@ class _DonorScreenState extends State<DonorScreen> {
                   SizedBox(height: 70),
                   InkWell(
                     onTap: () {
-                      if (fromkey.currentState!.validate()) {}
+                      if (fromkey.currentState!.validate()) {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => BloodRequest(),
+                          ),
+                        );
+                      }
                     },
                     child: AppButtom(
                       colorBorder: Color(0xffC8102E),

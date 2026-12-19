@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:nabd_plus/custom_widget/HistoryTile.dart';
 import 'package:nabd_plus/custom_widget/StatBox.dart';
 import 'package:nabd_plus/custom_widget/itemSwicth.dart';
+import 'package:nabd_plus/screen/donorregistration.dart';
 
 class DonorProfile extends StatefulWidget {
   const DonorProfile({super.key});
@@ -83,6 +84,7 @@ class _DonorProfileState extends State<DonorProfile> {
                       "Turn off when you can't donate. You\nwon't be notified.",
                 ),
               ),
+
               SizedBox(height: 13),
               Container(
                 padding: EdgeInsets.symmetric(vertical: 15, horizontal: 16),
@@ -122,14 +124,21 @@ class _DonorProfileState extends State<DonorProfile> {
                 ),
               ),
               SizedBox(height: 14),
-              Row(
-                children: [
-                  StatBox(text1: "6", text2: "Donations\n"),
-                  SizedBox(width: 10),
-                  StatBox(text1: "112", text2: "Days since\nlast"),
-                  SizedBox(width: 10),
-                  StatBox(text1: "90%", text2: "Response rate"),
-                ],
+              SizedBox(
+                width: double.infinity,
+                height: 100,
+                child: ListView(
+                  scrollDirection: Axis.horizontal,
+                
+                  children: [
+                    StatBox(text1: "6", text2: "Donations\n"),
+                    SizedBox(width: 10),
+                    StatBox(text1: "112", text2: "Days since\nlast"),
+                    SizedBox(width: 10),
+                    StatBox(text1: "90%", text2: "Response rate"),
+                  ],
+                  // ),
+                ),
               ),
               SizedBox(height: 16),
               Text(
@@ -166,6 +175,50 @@ class _DonorProfileState extends State<DonorProfile> {
                       text2: "2 Nov 2025",
                     ),
                   ],
+                ),
+              ),
+              SizedBox(height: 30),
+              Container(
+                padding: EdgeInsets.all(20),
+                width: double.infinity,
+                height: 75,
+                decoration: BoxDecoration(
+                  color: const Color(0xffD20D35),
+                  borderRadius: BorderRadius.circular(25),
+                ),
+
+                child: InkWell(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => DonorScreen()),
+                    );
+                  },
+
+                  child: Padding(
+                    padding: const EdgeInsets.only(left: 50.0),
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(
+                          Icons.volunteer_activism,
+                          size: 30,
+                          color: Colors.white,
+                        ),
+                        SizedBox(width: 15),
+                        Text(
+                          'Become a Donor',
+                          style: TextStyle(
+                            fontSize: 20,
+                            fontWeight: .w700,
+                            color: Colors.white,
+                          ),
+                        ),
+                        Spacer(),
+                        Icon(Icons.arrow_forward_ios, color: Colors.white),
+                      ],
+                    ),
+                  ),
                 ),
               ),
             ],
