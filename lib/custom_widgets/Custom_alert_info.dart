@@ -11,7 +11,7 @@ class CustomAlertInfo extends StatelessWidget {
         borderRadius: BorderRadius.circular(19),
         color: Color(0xffFFFFFF),
       ),
-      width: 350,
+      width: double.infinity,
       height: 134,
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),

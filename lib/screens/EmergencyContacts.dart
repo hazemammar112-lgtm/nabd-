@@ -69,7 +69,7 @@ class EmergencyContacts extends StatelessWidget {
                           MaterialPageRoute(
                             builder: (context) => const ReviewPassport(),
                           ),
-                        ); 
+                        );
                       },
                     ),
                     SizedBox(height: 10),

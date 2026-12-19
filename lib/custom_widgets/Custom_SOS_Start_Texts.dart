@@ -16,18 +16,12 @@ class CustomSOSStartTexts extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-
         Text(
           "Press and hold for 3 seconds. Your live location\nand identity token go to nearby responders and",
-          style: sameStyle() ,
+          style: sameStyle(),
           maxLines: 3,
         ),
-        Center(
-          child: Text(
-            "hospitals.",
-            style: sameStyle() ,
-          ),
-        ),
+        Center(child: Text("hospitals.", style: sameStyle())),
       ],
     );
   }

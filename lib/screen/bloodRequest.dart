@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:nabd_plus/custom_widget/AppButtom.dart';
 import 'package:nabd_plus/custom_widget/CheckItem.dart';
 import 'package:nabd_plus/custom_widget/StatBox.dart';
+import 'package:nabd_plus/screens/bottom_nav_bar_screen.dart';
 
 class BloodRequest extends StatelessWidget {
   const BloodRequest({super.key});
@@ -206,7 +207,15 @@ class BloodRequest extends StatelessWidget {
                   ),
                   SizedBox(height: 10),
                   InkWell(
-                    onTap: () {},
+                    onTap: () {
+                      Navigator.pushAndRemoveUntil(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => BottomNavBar(),
+                        ),
+                        (e) => false,
+                      );
+                    },
                     child: AppButtom(
                       colorBorder: Colors.white,
                       color: Color(0xff0E1A2B),

@@ -1,10 +1,10 @@
-
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/screen/donorProfile.dart';
 import 'package:nabd_plus/screens/All_screen_path.dart';
 
 class BottomNavBar extends StatefulWidget {
-  const BottomNavBar({super.key});
+  final int startIndex;
+  const BottomNavBar({super.key, this.startIndex = 0});
 
   @override
   State<BottomNavBar> createState() => _BottomNavBarState();
@@ -13,8 +13,7 @@ class BottomNavBar extends StatefulWidget {
 class _BottomNavBarState extends State<BottomNavBar> {
   int currentScreen = 0;
 
-  bool showBottomNav = true;
-
+  // ignore: non_constant_identifier_names
   List<Widget> Screens = [
     MedicalInfoScreen(),
     EmergencyQrScreen(),
@@ -23,25 +22,23 @@ class _BottomNavBarState extends State<BottomNavBar> {
   ];
 
   @override
+  void initState() {
+    super.initState();
+    currentScreen = widget.startIndex;
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: Screens[currentScreen],
-
-      bottomNavigationBar: showBottomNav
-          ? BottomNavigationBar(
-             onTap: (index) {
-  
-
-  setState(() {
-    currentScreen = index;
-
-    if (index == 0) {
-      showBottomNav = true;
-    } else {
-      showBottomNav = false;
-    }
-  });
-},
+      bottomNavigationBar: (currentScreen == 1 || currentScreen == 2)
+          ? null
+          : BottomNavigationBar(
+              onTap: (index) {
+                setState(() {
+                  currentScreen = index;
+                });
+              },
               currentIndex: currentScreen,
               type: BottomNavigationBarType.fixed,
               selectedItemColor: const Color(0xffA30D26),
@@ -72,8 +69,7 @@ class _BottomNavBarState extends State<BottomNavBar> {
                   label: "Donate",
                 ),
               ],
-            )
-          : null,
+            ),
     );
   }
 }

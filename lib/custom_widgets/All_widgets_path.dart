@@ -14,5 +14,4 @@ export 'Custom_button.dart';
 export 'Custom_SOS_Start_Texts.dart';
 export 'Custom_SOS_End_Texts.dart';
 export 'Custom_SOSCircles.dart';
-export 'Custom_Card.dart';
 export 'Custom_alert_info.dart';
